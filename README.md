@@ -12,6 +12,7 @@ MarketSphere is an end-to-end multi-vendor e-commerce, real-time inventory reser
 - **Assessment 01:** Marketplace storefront, seller & admin dashboards, Zod form validation, and fail-safe AI Copilot (`docs/assessment-01-storefront-ui.md`).
 - **Assessment 02:** Multi-vendor commerce REST APIs and resilient LLM orchestration (`docs/assessment-02-backend-apis.md`).
 - **Assessment 03:** Normalized commerce database schema, append-only stock ledger, and `pgvector` hybrid RAG retrieval (`docs/assessment-03-database-rag.md`).
+- **Assessment 04:** Marketplace security, tenant isolation, rate limiting, and AI prompt-injection guardrails (`docs/assessment-04-security.md`).
 
 ## Quick Start
 ```bash
@@ -23,3 +24,6 @@ cd backend && npm install && npm test
 
 # Database & RAG Engine
 cd database && npm install && npm test
+
+# Security & AI Guardrails
+cd security && npm install && npm test
