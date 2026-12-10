@@ -19,6 +19,7 @@ MarketSphere is an end-to-end multi-vendor e-commerce, real-time inventory reser
 - **Assessment 08:** Third-party commerce integrations, signed webhooks, and MCP tool calling (`docs/assessment-08-integrations-mcp.md`).
 - **Assessment 09:** Automated CI/CD pipeline, production Docker Compose, AI eval quality gates, observability & FinOps (`docs/assessment-09-ops-evals-cicd.md`).
 - **Assessment 10:** End-to-end system architecture, multi-vendor order saga orchestration, and Capstone integration (`docs/assessment-10-architecture-capstone.md`).
+- **Assessment 11:** Analytics, seller settlement payout ledger, and AI demand forecasting (`docs/assessment-11-analytics-settlement.md`).
 
 ## Quick Start
 ```bash
@@ -51,3 +52,6 @@ cd ops_evals && npm install && npm test
 
 # Capstone Multi-Vendor Saga Orchestrator
 cd capstone_orchestrator && npm install && npm test
+
+# Analytics, Settlement Ledger & AI Demand Forecasting
+cd analytics_settlement && npm install && npm test
