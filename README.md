@@ -14,6 +14,7 @@ MarketSphere is an end-to-end multi-vendor e-commerce, real-time inventory reser
 - **Assessment 03:** Normalized commerce database schema, append-only stock ledger, and `pgvector` hybrid RAG retrieval (`docs/assessment-03-database-rag.md`).
 - **Assessment 04:** Marketplace security, tenant isolation, rate limiting, and AI prompt-injection guardrails (`docs/assessment-04-security.md`).
 - **Assessment 05:** Python pricing & bulk feed engine with incremental AI knowledge pipeline (`docs/assessment-05-pricing-feed.md`).
+- **Assessment 06:** FastAPI product recommendation and semantic retrieval service (`docs/assessment-06-fastapi-recommendation.md`).
 
 ## Quick Start
 ```bash
@@ -31,3 +32,6 @@ cd security && npm install && npm test
 
 # Python Pricing & Feed Engine
 cd pricing_feed_engine && python -m unittest discover -s tests -v
+
+# FastAPI Recommendation Service
+cd recommendation_service && pip install -r requirements.txt && python -m unittest discover -s tests -v
