@@ -23,6 +23,7 @@ MarketSphere is an end-to-end multi-vendor e-commerce, real-time inventory reser
 - **Assessment 12:** Marketplace trust & safety, verified-purchase moderation, and AI content guard (`docs/assessment-12-trust-safety.md`).
 - **Assessment 13:** Returns, refunds, reverse logistics, and AI dispute triage (`docs/assessment-13-returns-logistics.md`).
 - **Assessment 14:** Multi-currency tax, cross-border compliance, and AI HS-code classifier (`docs/assessment-14-tax-compliance.md`).
+- **Assessment 15:** Multi-channel notifications, seller webhooks, and AI customer support copilot (`docs/assessment-15-notifications-copilot.md`).
 
 ## Quick Start
 ```bash
@@ -67,3 +68,6 @@ cd returns_logistics && npm install && npm test
 
 # Tax & Cross-Border Compliance
 cd tax_compliance && npm install && npm test
+
+# Multi-Channel Notifications & AI Support Copilot
+cd notifications_copilot && npm install && npm test
