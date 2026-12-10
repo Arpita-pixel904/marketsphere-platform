@@ -15,6 +15,7 @@ MarketSphere is an end-to-end multi-vendor e-commerce, real-time inventory reser
 - **Assessment 04:** Marketplace security, tenant isolation, rate limiting, and AI prompt-injection guardrails (`docs/assessment-04-security.md`).
 - **Assessment 05:** Python pricing & bulk feed engine with incremental AI knowledge pipeline (`docs/assessment-05-pricing-feed.md`).
 - **Assessment 06:** FastAPI product recommendation and semantic retrieval service (`docs/assessment-06-fastapi-recommendation.md`).
+- **Assessment 07:** Concurrency-safe inventory reservation engine and stateful HITL agentic workflow (`docs/assessment-07-inventory-agent.md`).
 
 ## Quick Start
 ```bash
@@ -35,3 +36,6 @@ cd pricing_feed_engine && python -m unittest discover -s tests -v
 
 # FastAPI Recommendation Service
 cd recommendation_service && pip install -r requirements.txt && python -m unittest discover -s tests -v
+
+# Inventory Reservation & HITL Agent
+cd inventory_engine && npm install && npm test
